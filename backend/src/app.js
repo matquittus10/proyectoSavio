@@ -4,6 +4,7 @@ import authRoutes from './routes/authRoutes.js';
 import academicoRoutes from './routes/academicoRoutes.js';
 import tareaRoutes from './routes/tareaRoutes.js';
 import entregaRoutes from './routes/entregaRoutes.js';
+import reporteRoutes from './routes/reporteRoutes.js';
 import { obtenerSalud } from './controllers/authController.js';
 import { manejadorErrores, rutaNoEncontrada } from './middleware/errorHandler.js';
 
@@ -19,6 +20,7 @@ export function crearApp() {
   app.use('/api/academico', academicoRoutes);
   app.use('/api/tareas', tareaRoutes);
   app.use('/api/entregas', entregaRoutes);
+  app.use('/api/reportes', reporteRoutes);
 
   app.use(rutaNoEncontrada);
   app.use(manejadorErrores);
