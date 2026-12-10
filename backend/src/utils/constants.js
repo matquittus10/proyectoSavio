@@ -1,0 +1,75 @@
+export const ROLES = Object.freeze({
+  COORDINACION: 'coordinacion',
+  DOCENTE: 'docente',
+  ESTUDIANTE: 'estudiante',
+  TUTOR: 'tutor'
+});
+
+export const LISTA_ROLES = Object.freeze(Object.values(ROLES));
+
+export const ESTADOS_TAREA = Object.freeze({
+  ABIERTA: 'abierta',
+  CERRADA: 'cerrada'
+});
+
+export const ESTADOS_ENTREGA = Object.freeze({
+  PENDIENTE: 'pendiente',
+  ENTREGADO: 'entregado',
+  ENTREGADO_TARDE: 'entregado_tarde',
+  NO_ENTREGADO: 'no_entregado',
+  CALIFICADO: 'calificado'
+});
+
+export const URGENCIAS_TAREA = Object.freeze({
+  VENCIDA: 'vencida',
+  PROXIMA: 'proxima',
+  EN_PLAZO: 'en_plazo',
+  COMPLETADA: 'completada'
+});
+
+export const CODIGOS_ERROR = Object.freeze({
+  VALIDATION_ERROR: 'VALIDATION_ERROR',
+  UNAUTHORIZED: 'UNAUTHORIZED',
+  FORBIDDEN: 'FORBIDDEN',
+  NOT_FOUND: 'NOT_FOUND',
+  CONFLICT: 'CONFLICT',
+  INTERNAL_ERROR: 'INTERNAL_ERROR'
+});
+
+export const HTTP_STATUS = Object.freeze({
+  OK: 200,
+  CREATED: 201,
+  BAD_REQUEST: 400,
+  UNAUTHORIZED: 401,
+  FORBIDDEN: 403,
+  NOT_FOUND: 404,
+  CONFLICT: 409,
+  INTERNAL_SERVER_ERROR: 500
+});
+
+export const REGLAS_ACADEMICAS = Object.freeze({
+  PUNTAJE_MINIMO: 0,
+  PUNTAJE_MAXIMO_DEFECTO: 100,
+  PUNTAJE_MAXIMO_LIMITE: 100,
+  HORAS_ALERTA_PROXIMA: 48,
+  UMBRAL_REZAGO_INCUMPLIMIENTO_PCT: 30,
+  UMBRAL_REZAGO_PROMEDIO_PCT: 60,
+  LONGITUD_MINIMA_TITULO: 3,
+  LONGITUD_MAXIMA_TITULO: 150,
+  LONGITUD_MAXIMA_DESCRIPCION: 2000,
+  LONGITUD_MAXIMA_COMENTARIO: 1000,
+  BCRYPT_ROUNDS: 10,
+  MS_POR_HORA: 60 * 60 * 1000
+});
+
+export const ESTADOS_CALIFICABLES = Object.freeze([
+  ESTADOS_ENTREGA.ENTREGADO,
+  ESTADOS_ENTREGA.ENTREGADO_TARDE,
+  ESTADOS_ENTREGA.NO_ENTREGADO,
+  ESTADOS_ENTREGA.CALIFICADO
+]);
+
+export const ESTADOS_BLOQUEADOS_ESTUDIANTE = Object.freeze([
+  ESTADOS_ENTREGA.CALIFICADO,
+  ESTADOS_ENTREGA.NO_ENTREGADO
+]);
