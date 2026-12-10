@@ -321,6 +321,17 @@ Roles:
       "calificadas": 1,
       "promedio_porcentual": 90
     }
+  ],
+  "historial_calificaciones": [
+    {
+      "tarea_id": 1,
+      "titulo": "Guía de Ecuaciones Lineales",
+      "materia_nombre": "Matemáticas",
+      "nota": 92,
+      "puntaje_maximo": 100,
+      "retroalimentacion": "Muy buen procedimiento. Revisar signo en el ejercicio 12.",
+      "calificado_en": "2026-12-09T14:00:00.000Z"
+    }
   ]
 }
 ```
