@@ -16,6 +16,7 @@ backend/data/
 # Build outputs
 dist/
 coverage/
+.vite/
 
 # OS / Editor
 .DS_Store
